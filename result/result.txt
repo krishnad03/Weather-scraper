@@ -1,0 +1,8 @@
+
+!! CURRENT WEATHER !!
+
+Location : Indore
+Time : 3:34
+Temperature : 27°C
+Condition : Plenty of sunshine Night: Clear
+
